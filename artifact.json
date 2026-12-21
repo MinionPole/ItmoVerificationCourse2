@@ -1,0 +1,53 @@
+{
+  "module": "HuffmanTop",
+  "api_version": 1,
+  "handout_version": 3,
+  "assignment": 2,
+  "variant": 335124,
+  "architecture": "x86_64",
+  "runtime_image": "sha256:f4be3dd70485f9db7d9ab45139a2e25721f12bce38ed27b1ebc087c99d4f390b",
+  "runtime_validation": {
+    "status": "verified-container",
+    "environment": {
+      "system": "Linux",
+      "architecture": "x86_64",
+      "libc": "glibc 2.39",
+      "distribution": "ubuntu",
+      "distribution_version": "24.04"
+    },
+    "library_sha256": "e45332c04a4d18d23f7c49f64be0472f0d077bf01715774cbbf591232be68f57",
+    "smoke": "PASS",
+    "checks": [
+      "compile",
+      "ram-smoke",
+      "public-waveform"
+    ],
+    "waveform": "public-ports-only"
+  },
+  "files": {
+    ".devcontainer/Dockerfile": "5d6d5d1e8b71032e4f073a4f8dc4eec6b8fac275aa2a715f00364f26fb2bd2bf",
+    ".devcontainer/devcontainer.json": "6dccff825d64f77894299982750919650cbe52d151e05c85f62dd449adf9ae30",
+    "LICENSE": "6dda77a83f649c9b0509273c2bf6a8111a12a03f515a39dd653d28e5930a03fd",
+    "Makefile": "4c8394aedb2750e52d10028a795f571825298fee504e447910da59a45c99fa33",
+    "README.md": "95479e2a46c8928efd350e5c6a23be92696e47c7dc833842a7aac05cc3bcf103",
+    "docs/huffman/README.md": "9971c763f5afad78b02953b3961200aebf0c4551422296ab42ffbad14284a75a",
+    "docs/huffman/algorithm.md": "2bee538a490c626428c2b6f9bf28b09bbf58fabc9c79083d74e948aa0fd3a641",
+    "docs/huffman/architecture.md": "d2b83bf71a2f88a8713051cbeb044030c71139f6e2524cca2e9ac60222683e46",
+    "docs/huffman/assignment-2.md": "7d46f84848d92df8179ac7e11243dfe7000a5e0d813bf1bb5b0b9d2baab9d5db",
+    "docs/huffman/cpp-api.md": "0019dfdbc3a90ed8e9dea606f4d658145da35d3b4d9f6aff09c69c89a41423ff",
+    "docs/huffman/data-format.md": "2a58a539cd3b332c5b7c80fd2c6656178e91d7f7ddb663c21cf092c1b03f9181",
+    "docs/huffman/devcontainer.md": "326a8f80f7ee530ee4e076d47092ea1b5cca38aa897caea077eb20c8f726e30b",
+    "docs/huffman/interfaces.md": "cb4c990d3effdc2ddbf4a11831a238e43fd6d8ad5b465c3cd5b88b9e6f56132f",
+    "docs/huffman/registers.md": "324f6caa5e60e28ab6e797b9fe7ce213251dda3ae83788066bfdcc26f0467e25",
+    "docs/huffman/runtime.md": "46888f45503488a8c6916c3e3b6f2f11eae381aa09aed2f3ae48f1bc8ba76f2a",
+    "docs/img/accelerator.svg": "0da28f81eb93002d19d88d9e0217b997d0675d7cc6b21677e157c63d7628670e",
+    "docs/img/cosimulation.svg": "6613e5546cc3c94fb870045bd1860cf9111ba0af474662037aff98b0b4d3db22",
+    "docs/lab-report-guide.md": "124e955cfee343a4159f6eb7e66d1af6cee7c6abde739e8311a98999b41a547d",
+    "docs/report-template.md": "e495cb6b9f947471cb982fe3e55946f3f71792243249d0a3d3e37ecf8305afba",
+    "include/huffman/dut.hpp": "05b4e465c54f519d528cda2619169e5450303f539677edd464e2ec5395b8c73a",
+    "lib/libhuffman_dut.so": "e45332c04a4d18d23f7c49f64be0472f0d077bf01715774cbbf591232be68f57",
+    "report-template.md": "e495cb6b9f947471cb982fe3e55946f3f71792243249d0a3d3e37ecf8305afba",
+    "scripts/check_environment.py": "e474bbe19c0af25faf6427f5f6259dd22d7771d40e2f1ffbcb8bed4851053594",
+    "smoke.cpp": "bf8d0dd2c8c8ad1ce6665314a5ae8f4568c2cb340b921541c21514b47e166644"
+  }
+}

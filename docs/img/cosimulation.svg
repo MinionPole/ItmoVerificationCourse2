@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Косимуляция через публичный C++ API">
+<defs><marker id="mm" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#2563a6" stroke-width="1.5"/></marker><marker id="stream" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#b45b15" stroke-width="1.5"/></marker></defs>
+<rect width="1280" height="100%" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#182b3d"><text x="36" y="42" font-size="25" font-weight="bold">Косимуляция через публичный C++ API</text><text x="36" y="73" font-size="15" fill="#526575">Тест вызывает библиотеку синхронно. RTL, сгенерированные заголовки и внутренние сигналы студенту не выдаются.</text>
+<rect x="30" y="125" width="280" height="390" rx="12" fill="#edf4fb" stroke="#7891a5" stroke-width="1.5"/>
+<text x="170.0" y="155" text-anchor="middle" font-size="17" font-weight="bold">Код студента</text>
+<rect x="50" y="195" width="240" height="100" rx="12" fill="#fff" stroke="#7891a5" stroke-width="1.5"/>
+<text x="170.0" y="225" text-anchor="middle" font-size="17" font-weight="bold">Сценарии и эталон</text>
+<text x="170.0" y="250" text-anchor="middle" font-size="14">входы, CSR, сравнения</text>
+<rect x="50" y="355" width="240" height="120" rx="12" fill="#fff" stroke="#7891a5" stroke-width="1.5"/>
+<text x="170.0" y="385" text-anchor="middle" font-size="17" font-weight="bold">Модель host memory</text>
+<text x="170.0" y="410" text-anchor="middle" font-size="14">данные и таблицы</text>
+<text x="170.0" y="435" text-anchor="middle" font-size="14">журнал callbacks</text>
+<rect x="375" y="105" width="860" height="430" rx="12" fill="#fafcfe" stroke="#7891a5" stroke-width="1.5" stroke-dasharray="8 5"/>
+<text x="400" y="140" font-size="18" fill="#526575">libhuffman_dut.so: закрытая реализация</text>
+<rect x="410" y="195" width="300" height="130" rx="12" fill="#e8e2f5" stroke="#7891a5" stroke-width="1.5"/>
+<text x="560.0" y="225" text-anchor="middle" font-size="17" font-weight="bold">huffman::Dut</text>
+<text x="560.0" y="250" text-anchor="middle" font-size="14">CPU-драйвер, clock/reset</text>
+<text x="560.0" y="275" text-anchor="middle" font-size="14">callbacks, запись VCD</text>
+<rect x="820" y="195" width="375" height="170" rx="12" fill="#e7f2e8" stroke="#7891a5" stroke-width="1.5"/>
+<text x="1007.5" y="225" text-anchor="middle" font-size="17" font-weight="bold">Verilator-модель HuffmanTop</text>
+<text x="1007.5" y="250" text-anchor="middle" font-size="14">DUT и runtime внутри .so</text>
+<text x="1007.5" y="275" text-anchor="middle" font-size="14">CSR / DMA / Codec / память</text>
+<text x="1007.5" y="300" text-anchor="middle" font-size="14">процессорного ядра нет</text>
+<path d="M290 240 H410" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)"/>
+<text x="315" y="220" font-size="13" fill="#526575">вызовы API</text>
+<path d="M710 250 H820" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)" marker-start="url(#mm)"/>
+<text x="720" y="230" font-size="13" fill="#526575">eval / порты</text>
+<path d="M410 310 H345 V415 H290" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)" marker-start="url(#mm)"/>
+<text x="315" y="395" font-size="13" fill="#526575">callbacks</text>
+<rect x="420" y="410" width="765" height="80" rx="12" fill="#fff" stroke="#7891a5" stroke-width="1.5"/>
+<text x="802.5" y="440" text-anchor="middle" font-size="17" font-weight="bold">VCD: clock/reset + io_slave_* + io_master_*</text>
+<text x="802.5" y="465" text-anchor="middle" font-size="14">Внутренние таблицы исследуют через CPU-чтение и внешние транзакции.</text>
+<rect x="35" y="575" width="1200" height="100" rx="12" fill="#f5f7fa" stroke="#7891a5" stroke-width="1.5"/>
+<text x="635.0" y="605" text-anchor="middle" font-size="17" font-weight="bold">Время продвигают tick, read64, write64 и reset</text>
+<text x="635.0" y="630" text-anchor="middle" font-size="14">Внутри этих вызовов обслуживается host memory. Один такт = 2 единицы VCD; фоновых потоков нет.</text>
+</g></svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="810" viewBox="0 0 1280 810" role="img" aria-label="HuffmanTop: архитектура и граница наблюдения">
+<defs><marker id="mm" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#2563a6" stroke-width="1.5"/></marker><marker id="stream" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#b45b15" stroke-width="1.5"/></marker></defs>
+<rect width="1280" height="100%" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#182b3d"><text x="36" y="42" font-size="25" font-weight="bold">HuffmanTop: архитектура и граница наблюдения</text><text x="36" y="73" font-size="15" fill="#526575">Синие связи — MM-транзакции; оранжевые — поток данных. Внутренние связи не входят в VCD.</text>
+<rect x="270" y="105" width="970" height="610" rx="12" fill="#fafcfe" stroke="#7891a5" stroke-width="1.5" stroke-dasharray="8 5"/>
+<text x="295" y="135" font-size="17" fill="#526575">DUT: аппаратная модель внутри libhuffman_dut.so</text>
+<rect x="25" y="155" width="205" height="130" rx="12" fill="#edf4fb" stroke="#7891a5" stroke-width="1.5"/>
+<text x="127.5" y="185" text-anchor="middle" font-size="17" font-weight="bold">C++ тест</text>
+<text x="127.5" y="210" text-anchor="middle" font-size="14">huffman::Dut</text>
+<text x="127.5" y="235" text-anchor="middle" font-size="14">read64 / write64</text>
+<rect x="25" y="400" width="205" height="140" rx="12" fill="#edf4fb" stroke="#7891a5" stroke-width="1.5"/>
+<text x="127.5" y="430" text-anchor="middle" font-size="17" font-weight="bold">Host memory</text>
+<text x="127.5" y="455" text-anchor="middle" font-size="14">модель студента</text>
+<text x="127.5" y="480" text-anchor="middle" font-size="14">read / write callbacks</text>
+<rect x="310" y="185" width="890" height="65" rx="12" fill="#dceafa" stroke="#7891a5" stroke-width="1.5"/>
+<text x="755.0" y="215" text-anchor="middle" font-size="17" font-weight="bold">Interconnect: 6 инициаторов / 8 получателей</text>
+<path d="M230 205 H310" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)"/>
+<text x="235" y="185" font-size="13" fill="#526575">io_slave_*</text>
+<path d="M310 230 H250 V455 H230" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)"/>
+<text x="35" y="380" font-size="13" fill="#526575">io_master_*</text>
+<rect x="310" y="315" width="170" height="90" rx="12" fill="#e8e2f5" stroke="#7891a5" stroke-width="1.5"/>
+<text x="395.0" y="345" text-anchor="middle" font-size="17" font-weight="bold">CSR</text>
+<text x="395.0" y="370" text-anchor="middle" font-size="14">0x0000–0x00ff</text>
+<rect x="510" y="315" width="200" height="90" rx="12" fill="#e7f2e8" stroke="#7891a5" stroke-width="1.5"/>
+<text x="610.0" y="345" text-anchor="middle" font-size="17" font-weight="bold">RAM · 64 KiB</text>
+<text x="610.0" y="370" text-anchor="middle" font-size="14">0x10000000…ffff</text>
+<rect x="740" y="315" width="210" height="90" rx="12" fill="#e7f2e8" stroke="#7891a5" stroke-width="1.5"/>
+<text x="845.0" y="345" text-anchor="middle" font-size="17" font-weight="bold">TableBuilder</text>
+<text x="845.0" y="370" text-anchor="middle" font-size="14">таблицы 0x1000/0x2000</text>
+<rect x="990" y="315" width="210" height="90" rx="12" fill="#fff1da" stroke="#7891a5" stroke-width="1.5"/>
+<text x="1095.0" y="345" text-anchor="middle" font-size="17" font-weight="bold">DMA обучения</text>
+<text x="1095.0" y="370" text-anchor="middle" font-size="14">управление 0x300</text>
+<path d="M395 250 V315" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)" marker-start="url(#mm)"/>
+<path d="M610 250 V315" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)" marker-start="url(#mm)"/>
+<path d="M845 250 V315" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)" marker-start="url(#mm)"/>
+<path d="M1095 250 V315" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)" marker-start="url(#mm)"/>
+<path d="M990 372 H950" fill="none" stroke="#b45b15" stroke-width="2.3" marker-end="url(#stream)"/>
+<rect x="310" y="540" width="175" height="95" rx="12" fill="#fff1da" stroke="#7891a5" stroke-width="1.5"/>
+<text x="397.5" y="570" text-anchor="middle" font-size="17" font-weight="bold">Входной DMA</text>
+<text x="397.5" y="595" text-anchor="middle" font-size="14">управление 0x200</text>
+<rect x="540" y="540" width="175" height="95" rx="12" fill="#e7f2e8" stroke="#7891a5" stroke-width="1.5"/>
+<text x="627.5" y="570" text-anchor="middle" font-size="17" font-weight="bold">Codec</text>
+<text x="627.5" y="595" text-anchor="middle" font-size="14">encode / decode</text>
+<rect x="770" y="540" width="175" height="95" rx="12" fill="#edf0f3" stroke="#7891a5" stroke-width="1.5"/>
+<text x="857.5" y="570" text-anchor="middle" font-size="17" font-weight="bold">Очередь</text>
+<text x="857.5" y="595" text-anchor="middle" font-size="14">64 выходных слова</text>
+<rect x="1000" y="540" width="200" height="95" rx="12" fill="#fff1da" stroke="#7891a5" stroke-width="1.5"/>
+<text x="1100.0" y="570" text-anchor="middle" font-size="17" font-weight="bold">Выходной DMA</text>
+<text x="1100.0" y="595" text-anchor="middle" font-size="14">управление 0x100</text>
+<path d="M485 585 H540" fill="none" stroke="#b45b15" stroke-width="2.3" marker-end="url(#stream)"/>
+<path d="M715 585 H770" fill="none" stroke="#b45b15" stroke-width="2.3" marker-end="url(#stream)"/>
+<path d="M945 585 H1000" fill="none" stroke="#b45b15" stroke-width="2.3" marker-end="url(#stream)"/>
+<path d="M330 540 V465 H290 V270 H330 V250" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)"/>
+<text x="300" y="450" font-size="13" fill="#526575">MM: чтение входа</text>
+<path d="M625 540 V485 H725 V270 H700 V250" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)"/>
+<text x="665" y="465" font-size="13" fill="#526575">MM: чтение таблиц</text>
+<path d="M1110 540 V465 H1220 V270 H1175 V250" fill="none" stroke="#2563a6" stroke-width="2.3" marker-end="url(#mm)"/>
+<text x="1040" y="450" font-size="13" fill="#526575">MM: запись выхода</text>
+<text x="330" y="685" font-size="15" fill="#526575">CSR задаёт режим, базы таблиц и reset дерева. CPU-ядра внутри DUT нет.</text>
+<text x="35" y="755" font-size="15" fill="#526575">Снаружи видны clock/reset, io_slave_*, io_master_*. RAM/CSR обслуживаются внутри; host callbacks — только снаружи.</text>
+<text x="35" y="784" font-size="15" fill="#526575">DMA — линейный StreamDma; полный FastVDMA API здесь не используется.</text>
+</g></svg>
